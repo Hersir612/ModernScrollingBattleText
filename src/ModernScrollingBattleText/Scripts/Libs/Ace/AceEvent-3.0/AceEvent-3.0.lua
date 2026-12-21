@@ -9,7 +9,7 @@
 -- claims — see the PE section below.
 --------------------------------------------------------------------------------
 
-local MAJOR, MINOR = "AceEvent-3.0", 4
+local MAJOR, MINOR = "AceEvent-3.0", 5
 local AceEvent = LibStub:NewLibrary(MAJOR, MINOR)
 if not AceEvent then return end
 
@@ -57,7 +57,7 @@ end
 
 ------------------------------------------------- Allods extension: personal events
 -- `common.EnablePersonalEvent(E, unitId)` filters engine event E down to enrolled
--- unit ids. The filter is per (event, unitId) and GLOBAL to the addon, while any
+-- unit ids. Filters are shared across addons. Within one addon, any
 -- number of modules/roles may watch the same unit — so the raw Enable/Disable
 -- pair must not be flipped blindly (v1 disabled on the first Unregister, yanking
 -- the filter out from under every other watcher). Claims are now REFCOUNTED with
@@ -74,10 +74,9 @@ end
 -- The CallbackHandler subscription stays one per (owner, event) as usual; with
 -- the filter active the callback receives events for EVERY claimed unit, so
 -- dispatch on the params id inside the handler. Mixing filtered and unfiltered
--- subscribers on one engine event remains the caller's responsibility. Events
--- the engine cannot filter by object make EnablePersonalEvent THROW; that is
--- a valid outcome (delivery just stays unfiltered), hence the explicit pcall
--- probes below — contract, not error masking.
+-- subscribers on one engine event remains the caller's responsibility.
+-- Only personal events listed by common.EnablePersonalEvent in client 18.0
+-- may request a filter. Other events retain the ordinary subscription.
 --
 -- UnregisterEvent also releases the owner's claims on that event, and
 -- UnregisterAllEvents releases all of the owner's claims (wrapped below), so
@@ -89,6 +88,20 @@ AceEvent.peDefaultToken = AceEvent.peDefaultToken or {} -- sentinel for token-le
 
 local peClaims, peOwned, peDefaultToken =
       AceEvent.peClaims, AceEvent.peOwned, AceEvent.peDefaultToken
+
+local personalEvents = {
+	EVENT_UNIT_DAMAGE_RECEIVED = true,
+	EVENT_UNIT_HEAL_RECEIVED = true,
+	EVENT_DEVICE_DAMAGE_RECEIVED = true,
+	EVENT_DEVICE_HEAL_RECEIVED = true,
+	EVENT_OBJECT_BUFFS_CHANGED = true,
+	EVENT_OBJECT_BUFF_ADDED = true,
+	EVENT_OBJECT_BUFF_REMOVED = true,
+	EVENT_OBJECT_BUFF_CHANGED = true,
+	EVENT_OBJECT_HEALTH_CHANGED = true,
+	EVENT_OBJECT_MANA_CHANGED = true,
+	EVENT_MANA_RECEIVED = true,
+}
 
 local function peAcquire(owner, eventname, unitId, token)
 	local byUnit = peClaims[eventname]
@@ -108,10 +121,7 @@ local function peAcquire(owner, eventname, unitId, token)
 	if not oTokens then oTokens = {}; oUnits[unitId] = oTokens end
 	oTokens[token] = true
 
-	if first then
-		-- probe: throws on events the engine cannot filter -> stay unfiltered
-		pcall(common.EnablePersonalEvent, eventname, unitId)
-	end
+	if first then common.EnablePersonalEvent(eventname, unitId) end
 end
 
 local function peRelease(owner, eventname, unitId, token)
@@ -125,8 +135,7 @@ local function peRelease(owner, eventname, unitId, token)
 	if next(owners) == nil then
 		byUnit[unitId] = nil
 		if next(byUnit) == nil then peClaims[eventname] = nil end
-		-- probe: symmetric with the enable probe above
-		pcall(common.DisablePersonalEvent, eventname, unitId)
+		if personalEvents[eventname] then common.DisablePersonalEvent(eventname, unitId) end
 	end
 
 	local oEvents = peOwned[owner]
@@ -168,6 +177,7 @@ end
 function AceEvent.RegisterPersonalEvent(self, eventname, unitId, method, token)
 	if unitId == nil then return end
 	self:RegisterEvent(eventname, method)
+	if not personalEvents[eventname] then return end
 	peAcquire(self, eventname, unitId, token == nil and peDefaultToken or token)
 end
 

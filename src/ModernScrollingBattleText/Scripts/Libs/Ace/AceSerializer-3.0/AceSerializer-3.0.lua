@@ -7,13 +7,13 @@
 -- control-code format and the n==30 escape collision handling are preserved exactly.
 --------------------------------------------------------------------------------
 
-local MAJOR, MINOR = "AceSerializer-3.0", 2
+local MAJOR, MINOR = "AceSerializer-3.0", 3
 local AceSerializer = LibStub:NewLibrary(MAJOR, MINOR)
 if not AceSerializer then return end
 
 local strbyte, strchar, gsub, gmatch, format =
       string.byte, string.char, string.gsub, string.gmatch, string.format
-local error, pcall = error, pcall
+local error, unpack = error, unpack
 local type, tostring, tonumber = type, tostring, tonumber
 local pairs, select, frexp = pairs, select, math.frexp
 local tconcat = table.concat
@@ -89,86 +89,76 @@ function AceSerializer:Serialize(...)
 end
 
 ----------------------------------------------------------------- deserialize
-local function DeserializeStringHelper(escape)
-	if escape < "~\122" then
-		return strchar(strbyte(escape, 2, 2) - 64)
-	elseif escape == "~\122" then
-		return "\030"
-	elseif escape == "~\123" then
-		return "\127"
-	elseif escape == "~\124" then
-		return "\126"
-	elseif escape == "~\125" then
-		return "\94"
-	end
-	error("AceSerializer: invalid escape '" .. escape .. "'")
+-- Decode failures travel separately from the result: nil and false are valid values.
+local function unescape(escape)
+	local n = strbyte(escape, 2)
+	if n == 122 then return "\030" end
+	if n == 123 then return "\127" end
+	if n == 124 then return "~" end
+	if n == 125 then return "^" end
+	return strchar(n - 64)
 end
 
-local function DeserializeValue(iter, single, ctl, data)
-	if not single then
-		ctl, data = iter()
-	end
-	if not ctl then
-		error("AceSerializer: missing terminator ('^^').")
-	end
-	if ctl == "^^" then
-		return
-	end
-
-	local res
+local function readValue(iter, ctl, data, depth)
+	if not ctl then return nil, "missing terminator ('^^')." end
 	if ctl == "^S" then
-		res = gsub(data, "~.", DeserializeStringHelper)
+		if data:find("~[^@-}]") or data:find("~$") then return nil, "invalid escape." end
+		return (gsub(data, "~.", unescape))
 	elseif ctl == "^N" then
-		res = tonumber(data)
-		if not res then error("AceSerializer: invalid number '" .. tostring(data) .. "'.") end
+		local value = tonumber(data)
+		if not value then return nil, "invalid number." end
+		return value
 	elseif ctl == "^F" then
-		local ctl2, e = iter()
-		if ctl2 ~= "^f" then error("AceSerializer: invalid float (expected '^f').") end
-		local m = tonumber(data)
-		e = tonumber(e)
-		if not (m and e) then error("AceSerializer: invalid float mantissa/exponent.") end
-		res = m * (2 ^ e)
+		local marker, exponent = iter()
+		if marker ~= "^f" then return nil, "invalid float (expected '^f')." end
+		local m, e = tonumber(data), tonumber(exponent)
+		if not (m and e) then return nil, "invalid float mantissa/exponent." end
+		return m * (2 ^ e)
 	elseif ctl == "^B" then
-		res = true
+		return true
 	elseif ctl == "^b" then
-		res = false
+		return false
 	elseif ctl == "^Z" then
-		res = nil
+		return nil
 	elseif ctl == "^T" then
-		res = {}
+		if depth >= 128 then return nil, "table nesting limit exceeded." end
+		local result = {}
 		while true do
 			local c, d = iter()
-			if c == "^t" then break end
-			local k = DeserializeValue(iter, true, c, d)
-			if k == nil then error("AceSerializer: table key is nil.") end
+			if c == "^t" then return result end
+			local key, err = readValue(iter, c, d, depth + 1)
+			if err then return nil, err end
+			if key == nil or key ~= key then return nil, "invalid table key." end
 			c, d = iter()
-			local v = DeserializeValue(iter, true, c, d)
-			res[k] = v
+			local value, why = readValue(iter, c, d, depth + 1)
+			if why then return nil, why end
+			result[key] = value
 		end
-	else
-		error("AceSerializer: invalid control code '" .. tostring(ctl) .. "'.")
 	end
-
-	if not single then
-		return res, DeserializeValue(iter)
-	else
-		return res
-	end
+	return nil, "invalid control code '" .. ctl .. "'."
 end
 
 function AceSerializer:Deserialize(str)
-	str = gsub(str, "[%c ]", "")  -- strip whitespace / control chars
-
+	if type(str) ~= "string" then return false, "AceSerializer: expected a string." end
+	str = gsub(str, "[%c ]", "")
 	local iter = gmatch(str, "(^.)([^^]*)")
-	local ctl = iter()
-	if not ctl or ctl ~= "^1" then
+	if str:sub(1, 3) ~= "^1^" or iter() ~= "^1" then
 		return false, "AceSerializer: supplied data is not AceSerializer-1 data."
 	end
-
-	-- pcall is the API contract, not error masking: Deserialize returns
-	-- (false, err) for malformed input (upstream Ace3 semantics) and callers
-	-- branch on the boolean.
-	return pcall(DeserializeValue, iter)
+	local values, n = {}, 0
+	while true do
+		local ctl, data = iter()
+		if ctl == "^^" then
+			if data ~= "" or iter() then return false, "AceSerializer: trailing data." end
+			return true, unpack(values, 1, n)
+		end
+		local value, err = readValue(iter, ctl, data, 0)
+		if err then return false, "AceSerializer: " .. err end
+		-- Bound the number of return slots before calling unpack on imported data.
+		if n >= 4096 then return false, "AceSerializer: too many values." end
+		n = n + 1
+		values[n] = value
+	end
 end
 
 ----------------------------------------------------------------- embedding

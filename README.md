@@ -107,7 +107,7 @@ scripts/test.sh    # headless-тесты: мок движка + все набо�
 
 - **Ядро — self-contained** (как ModernBossMod): боевой пайплайн/анимации не
   зависят от Ace. Конфиг-GUI (Фаза 4) — на вендоренном `AceConfig`/`AceGUI-Allods`
-  из LibAce-Allods v2.2.2. Описание синхронизации кода и шаблонов находится
+  из LibAce-Allods v2.2.2 с AceEvent и AceSerializer из ревизии `f9c3460`. Описание синхронизации кода и шаблонов находится
   в `src/ModernScrollingBattleText/Scripts/Libs/Ace/VENDOR.txt`. Для перемещения областей используется
   LibMovers ревизии 5 (`ab8831a`). Тест `tests/acegui.lua` открывает все семь вкладок
   редактора с настоящим AceConfigDialog и имитацией виджетов клиента.

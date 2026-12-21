@@ -10,5 +10,5 @@
 Global("MikSBT", nil)
 
 -- Версия аддона (сверяется с тегом при упаковке) ----------
-local VERSION = "0.7.0"
+local VERSION = "0.7.1"
 Global("ADDON_VERSION", VERSION)

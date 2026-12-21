@@ -1,10 +1,10 @@
-- Появился пакет ModernScrollingBattleText.pak для Allods Open Addons и сведения о версии в списке дополнений.
-- В основном ZIP и PAK русская локализация использует Windows-1251. Для UTF-8 скачайте ZIP с суффиксом -utf8.
+- Обновили AceEvent и AceSerializer для клиента 18.0. Персональные фильтры применяются только к поддерживаемым событиям.
+- При разборе повреждённых профилей библиотека возвращает описание ошибки без `pcall`. Формат профилей сохранён.
 
 ### SHA-256
 
 ```text
-197ca06bff1c47aa4555094605f73b239687bde83745670dfb5f0f2e0762fe1f  ModernScrollingBattleText-0.7.0.zip
-05481bccda9cf2dcd61a92a72122d8138fdd00c8b55b672fc5284d306a8ab2cb  ModernScrollingBattleText-0.7.0-utf8.zip
-fb32abd64b73252d242e4ada9b7bac879d0a1ea7daa3fb0159bcbd28c47e8b67  ModernScrollingBattleText.pak
+0e60c97cfe0d1afae59107f7c2338174d006c97e39745dabe4d516a9b50507ec  ModernScrollingBattleText-0.7.1.zip
+251bfa6014ccdb5108ae17da6d70dc74fea14386197d1942076fbed85143de13  ModernScrollingBattleText-0.7.1-utf8.zip
+dfe409ed95d09fbdfae84e9ad243ad9d34d68dbad79db7f689a193996fb32645  ModernScrollingBattleText.pak
 ```

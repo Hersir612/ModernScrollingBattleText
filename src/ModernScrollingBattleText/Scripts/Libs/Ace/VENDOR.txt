@@ -1,3 +1,6 @@
+AceEvent-3.0, AceSerializer-3.0 from LibAce-Allods f9c34608a63d8a3308b7450124688d411b223597
+Other modules retain the base revision and local changes below.
+
 LibAce-Allods vendored copy
 source: LibAce-Allods
 commit: f6622218ace5d588655bc7c7eaea874c773e6aa5 (tag v2.2.2)
