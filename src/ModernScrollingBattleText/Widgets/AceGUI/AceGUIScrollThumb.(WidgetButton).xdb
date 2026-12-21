@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- Glide-slider thumb. Replicates Universe SliderButton (X/Y CENTER). A nine-slice
+     steel plate of its own (Textures/AceSkinScrollThumb*), separate from the Slider
+     widget's thumb so restyling the scrollbar never recolours the Slider control. -->
+<WidgetButton>
+	<Placement>
+		<X><Align>WIDGET_ALIGN_CENTER</Align><Size>20</Size></X>
+		<Y><Align>WIDGET_ALIGN_CENTER</Align><Size>30</Size></Y>
+	</Placement>
+	<IgnoreDblClick>true</IgnoreDblClick>
+	<Visible>true</Visible>
+	<Variants>
+		<Item>
+			<StateNormal><LayerMain href="Textures/AceSkinScrollThumb.(WidgetLayerTiledTexture).xdb" /></StateNormal>
+			<StateHighlighted><LayerMain href="Textures/AceSkinScrollThumbH.(WidgetLayerTiledTexture).xdb" /></StateHighlighted>
+			<StatePushed><LayerMain href="Textures/AceSkinScrollThumbH.(WidgetLayerTiledTexture).xdb" /></StatePushed>
+		</Item>
+	</Variants>
+</WidgetButton>

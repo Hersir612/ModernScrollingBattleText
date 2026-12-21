@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<UIAddon>
+	<Name>ModernScrollingBattleText</Name>
+	<Author>Hersir</Author>
+	<Version>0.7.0</Version>
+	<userAddonInfo>
+		<author>Hersir</author>
+		<version>0.7.0</version>
+	</userAddonInfo>
+	<Desc>Scrolling combat text for Allods Online (port of Mik's Scrolling Battle Text).</Desc>
+	<AutoStart>true</AutoStart>
+	<Form href="Widgets/MainForm.(WidgetForm).xdb" />
+	<ScriptFileRefs>
+		<!-- LibAce-Allods (vendored), load BEFORE the addon's own modules. -->
+		<Item href="Scripts/Libs/Ace/LibStub/LibStub.lua" />
+		<Item href="Scripts/Libs/Ace/AceCore-3.0/AceCore-3.0.lua" />
+		<Item href="Scripts/Libs/Ace/CallbackHandler-1.0/CallbackHandler-1.0.lua" />
+		<Item href="Scripts/Libs/Ace/LibSharedMedia-3.0/LibSharedMedia-3.0.lua" />
+		<Item href="Scripts/Libs/Ace/AceHook-3.0/AceHook-3.0.lua" />
+		<Item href="Scripts/Libs/Ace/AceTimer-3.0/AceTimer-3.0.lua" />
+		<Item href="Scripts/Libs/Ace/AceEvent-3.0/AceEvent-3.0.lua" />
+		<Item href="Scripts/Libs/Ace/AceBucket-3.0/AceBucket-3.0.lua" />
+		<Item href="Scripts/Libs/Ace/AceConsole-3.0/AceConsole-3.0.lua" />
+		<Item href="Scripts/Libs/Ace/AceLocale-3.0/AceLocale-3.0.lua" />
+		<Item href="Scripts/Libs/Ace/AceSerializer-3.0/AceSerializer-3.0.lua" />
+		<Item href="Scripts/Libs/Ace/AceComm-3.0/AceComm-3.0.lua" />
+		<Item href="Scripts/Libs/Ace/AceTab-3.0/AceTab-3.0.lua" />
+		<Item href="Scripts/Libs/Ace/AceDB-3.0/AceDB-3.0.lua" />
+		<Item href="Scripts/Libs/Ace/AceConfigRegistry-3.0/AceConfigRegistry-3.0.lua" />
+		<Item href="Scripts/Libs/Ace/AceConfigCmd-3.0/AceConfigCmd-3.0.lua" />
+		<Item href="Scripts/Libs/Ace/AceConfigDialog-Allods/AceConfigDialog-Allods.lua" />
+		<Item href="Scripts/Libs/Ace/AceConfig-3.0/AceConfig-3.0.lua" />
+		<Item href="Scripts/Libs/Ace/AceDBOptions-3.0/AceDBOptions-3.0.lua" />
+		<Item href="Scripts/Libs/Ace/LibAceConfigHelper/LibAceConfigHelper.lua" />
+		<Item href="Scripts/Libs/Ace/AceAddon-3.0/AceAddon-3.0.lua" />
+		<Item href="Scripts/Libs/Ace/AceGUI-Allods/AceGUI-Allods.lua" />
+		<Item href="Scripts/Libs/Ace/AceGUI-Allods/AceGUI-Allods-Widgets.lua" />
+		<Item href="Scripts/Libs/Ace/AceGUI-Allods/AceGUI-Allods-Factory.lua" />
+		<Item href="Scripts/Libs/Ace/AceGUI-Allods/AceGUI-Allods-Backend.lua" />
+		<!-- MSBT modules -->
+		<Item href="Scripts/Utils.lua" />
+		<Item href="Scripts/Globals.lua" />
+		<Item href="Scripts/Core.lua" />
+		<Item href="Scripts/Locales.lua" />
+		<Item href="Scripts/Locales/eng.lua" />
+		<Item href="Scripts/Locales/rus.lua" />
+		<Item href="Scripts/Profiles.lua" />
+		<Item href="Scripts/Media.lua" />
+		<Item href="Scripts/Animations.lua" />
+		<Item href="Scripts/AnimationStyles.lua" />
+		<Item href="Scripts/Subscriptions.lua" />
+		<Item href="Scripts/Parser.lua" />
+		<Item href="Scripts/Main.lua" />
+		<Item href="Scripts/Triggers.lua" />
+		<Item href="Scripts/Cooldowns.lua" />
+		<Item href="Scripts/Loot.lua" />
+		<Item href="Scripts/LibDnD.lua" />
+		<Item href="Scripts/Config.lua" />
+		<Item href="Scripts/Options.lua" />
+		<Item href="Scripts/Libs/LibMovers/LibMovers-Allods.lua" />
+		<Item href="Scripts/Libs/LibMovers/AceView.lua" />
+		<Item href="Scripts/Mover.lua" />
+		<Item href="Scripts/Init.lua" />
+	</ScriptFileRefs>
+</UIAddon>

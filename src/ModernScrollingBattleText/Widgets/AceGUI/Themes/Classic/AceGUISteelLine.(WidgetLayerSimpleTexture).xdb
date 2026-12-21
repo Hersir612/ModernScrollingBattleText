@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- 1px "steel" rule: the divider under a Frame's title bar and the two lines that
+     flank a Heading's text. A coloured SimpleTexture renders directly, so the line
+     needs no SetBackgroundColor (and therefore never becomes click-pickable). -->
+<WidgetLayerSimpleTexture>
+	<Color>0xE65C6673</Color>
+	<BlendEffect>BLEND_EFFECT_ALPHABLND</BlendEffect>
+</WidgetLayerSimpleTexture>

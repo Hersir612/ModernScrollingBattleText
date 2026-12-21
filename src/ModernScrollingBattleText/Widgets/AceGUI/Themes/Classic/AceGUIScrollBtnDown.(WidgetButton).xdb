@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- incButton (bottom) of the discrete overlay. A steel plate with an arrow
+     (Textures/AceSkinScrollDown), brightened on hover. Mirrors Universe ButtonDown. -->
+<WidgetButton>
+	<Name />
+	<Priority>8</Priority>
+	<Placement>
+		<X><Align>WIDGET_ALIGN_CENTER</Align><Size>20</Size></X>
+		<Y><Align>WIDGET_ALIGN_HIGH</Align><Pos>0</Pos><HighPos>0</HighPos><Size>20</Size></Y>
+	</Placement>
+	<Visible>true</Visible>
+	<IgnoreDblClick>true</IgnoreDblClick>
+	<Variants>
+		<Item>
+			<LayerHighlight href="AceGUIRowHi.(WidgetLayerSimpleTexture).xdb" />
+			<StateNormal><LayerMain href="Textures/AceSkinScrollDown.(WidgetLayerSimpleTexture).xdb" /></StateNormal>
+			<StatePushed><LayerMain href="Textures/AceSkinScrollDown.(WidgetLayerSimpleTexture).xdb" /></StatePushed>
+			<PushedOffset x="0" y="1" />
+		</Item>
+	</Variants>
+</WidgetButton>

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<WidgetPanel>
+	<Name>AceGUIHost</Name>
+	<Priority>9000</Priority>
+	<Children>
+		<Item href="AceGUILabel.(WidgetTextView).xdb" />
+		<Item href="AceGUIHeading.(WidgetPanel).xdb" />
+		<Item href="AceGUIButton.(WidgetButton).xdb" />
+		<Item href="AceGUICheckBox.(WidgetButton).xdb" />
+		<Item href="AceGUIEditBox.(WidgetPanel).xdb" />
+		<Item href="AceGUIEdit.(WidgetEditLine).xdb#xpointer(/WidgetEditLine)" />
+		<Item href="AceGUIMultiEditBox.(WidgetPanel).xdb" />
+		<Item href="AceGUIMultiEdit.(WidgetEditBox).xdb#xpointer(/WidgetEditBox)" />
+		<Item href="AceGUISlider.(WidgetPanel).xdb" />
+		<Item href="AceGUISliderBar.(WidgetDiscreteSlider).xdb#xpointer(/WidgetDiscreteSlider)" />
+		<Item href="AceGUISliderValue.(WidgetEditLine).xdb#xpointer(/WidgetEditLine)" />
+		<Item href="AceGUIDropdown.(WidgetPanel).xdb" />
+		<Item href="AceGUIDropPopup.(WidgetPanel).xdb" />
+		<Item href="AceGUIDropOption.(WidgetButton).xdb" />
+		<Item href="AceGUIColorPicker.(WidgetButton).xdb" />
+		<Item href="AceGUISimpleGroup.(WidgetPanel).xdb" />
+		<Item href="AceGUIInlineGroup.(WidgetPanel).xdb" />
+		<Item href="AceGUIFrame.(WidgetPanel).xdb" />
+		<Item href="AceGUITabGroup.(WidgetPanel).xdb" />
+		<Item href="AceGUITreeGroup.(WidgetPanel).xdb" />
+		<Item href="AceGUITab.(WidgetButton).xdb" />
+		<Item href="AceGUITooltip.(WidgetPanel).xdb" />
+		<Item href="AceGUIBarGradient.(WidgetPanel).xdb" />
+		<Item href="AceGUIBarGradientSoft.(WidgetPanel).xdb" />
+		<Item href="AceGUIScrollStatic.(WidgetScrollableContainer).xdb#xpointer(/WidgetScrollableContainer)" />
+		<Item href="AceGUIScrollStatic2.(WidgetScrollableContainer).xdb#xpointer(/WidgetScrollableContainer)" />
+		<Item href="AceGUIScrollStatic3.(WidgetScrollableContainer).xdb#xpointer(/WidgetScrollableContainer)" />
+		<Item href="Themes/ElvUI/AceGUILabel.(WidgetTextView).xdb" />
+		<Item href="Themes/ElvUI/AceGUIHeading.(WidgetPanel).xdb" />
+		<Item href="Themes/ElvUI/AceGUIButton.(WidgetButton).xdb" />
+		<Item href="Themes/ElvUI/AceGUICheckBox.(WidgetButton).xdb" />
+		<Item href="Themes/ElvUI/AceGUIEditBox.(WidgetPanel).xdb" />
+		<Item href="Themes/ElvUI/AceGUIEdit.(WidgetEditLine).xdb#xpointer(/WidgetEditLine)" />
+		<Item href="Themes/ElvUI/AceGUIMultiEditBox.(WidgetPanel).xdb" />
+		<Item href="Themes/ElvUI/AceGUIMultiEdit.(WidgetEditBox).xdb#xpointer(/WidgetEditBox)" />
+		<Item href="Themes/ElvUI/AceGUISlider.(WidgetPanel).xdb" />
+		<Item href="Themes/ElvUI/AceGUISliderBar.(WidgetDiscreteSlider).xdb#xpointer(/WidgetDiscreteSlider)" />
+		<Item href="Themes/ElvUI/AceGUISliderValue.(WidgetEditLine).xdb#xpointer(/WidgetEditLine)" />
+		<Item href="Themes/ElvUI/AceGUIDropdown.(WidgetPanel).xdb" />
+		<Item href="Themes/ElvUI/AceGUIDropPopup.(WidgetPanel).xdb" />
+		<Item href="Themes/ElvUI/AceGUIDropOption.(WidgetButton).xdb" />
+		<Item href="Themes/ElvUI/AceGUIColorPicker.(WidgetButton).xdb" />
+		<Item href="Themes/ElvUI/AceGUISimpleGroup.(WidgetPanel).xdb" />
+		<Item href="Themes/ElvUI/AceGUIInlineGroup.(WidgetPanel).xdb" />
+		<Item href="Themes/ElvUI/AceGUIFrame.(WidgetPanel).xdb" />
+		<Item href="Themes/ElvUI/AceGUITabGroup.(WidgetPanel).xdb" />
+		<Item href="Themes/ElvUI/AceGUITreeGroup.(WidgetPanel).xdb" />
+		<Item href="Themes/ElvUI/AceGUITab.(WidgetButton).xdb" />
+		<Item href="Themes/ElvUI/AceGUITooltip.(WidgetPanel).xdb" />
+		<Item href="Themes/ElvUI/AceGUIScrollStatic.(WidgetScrollableContainer).xdb#xpointer(/WidgetScrollableContainer)" />
+		<Item href="Themes/ElvUI/AceGUIScrollStatic2.(WidgetScrollableContainer).xdb#xpointer(/WidgetScrollableContainer)" />
+		<Item href="Themes/ElvUI/AceGUIScrollStatic3.(WidgetScrollableContainer).xdb#xpointer(/WidgetScrollableContainer)" />
+		<Item href="Themes/Classic/AceGUILabel.(WidgetTextView).xdb" />
+		<Item href="Themes/Classic/AceGUIHeading.(WidgetPanel).xdb" />
+		<Item href="Themes/Classic/AceGUIButton.(WidgetButton).xdb" />
+		<Item href="Themes/Classic/AceGUICheckBox.(WidgetButton).xdb" />
+		<Item href="Themes/Classic/AceGUIEditBox.(WidgetPanel).xdb" />
+		<Item href="Themes/Classic/AceGUIEdit.(WidgetEditLine).xdb#xpointer(/WidgetEditLine)" />
+		<Item href="Themes/Classic/AceGUIMultiEditBox.(WidgetPanel).xdb" />
+		<Item href="Themes/Classic/AceGUIMultiEdit.(WidgetEditBox).xdb#xpointer(/WidgetEditBox)" />
+		<Item href="Themes/Classic/AceGUISlider.(WidgetPanel).xdb" />
+		<Item href="Themes/Classic/AceGUISliderBar.(WidgetDiscreteSlider).xdb#xpointer(/WidgetDiscreteSlider)" />
+		<Item href="Themes/Classic/AceGUISliderValue.(WidgetEditLine).xdb#xpointer(/WidgetEditLine)" />
+		<Item href="Themes/Classic/AceGUIDropdown.(WidgetPanel).xdb" />
+		<Item href="Themes/Classic/AceGUIDropPopup.(WidgetPanel).xdb" />
+		<Item href="Themes/Classic/AceGUIDropOption.(WidgetButton).xdb" />
+		<Item href="Themes/Classic/AceGUIColorPicker.(WidgetButton).xdb" />
+		<Item href="Themes/Classic/AceGUISimpleGroup.(WidgetPanel).xdb" />
+		<Item href="Themes/Classic/AceGUIInlineGroup.(WidgetPanel).xdb" />
+		<Item href="Themes/Classic/AceGUIFrame.(WidgetPanel).xdb" />
+		<Item href="Themes/Classic/AceGUITabGroup.(WidgetPanel).xdb" />
+		<Item href="Themes/Classic/AceGUITreeGroup.(WidgetPanel).xdb" />
+		<Item href="Themes/Classic/AceGUITab.(WidgetButton).xdb" />
+		<Item href="Themes/Classic/AceGUITooltip.(WidgetPanel).xdb" />
+		<Item href="Themes/Classic/AceGUIScrollStatic.(WidgetScrollableContainer).xdb#xpointer(/WidgetScrollableContainer)" />
+		<Item href="Themes/Classic/AceGUIScrollStatic2.(WidgetScrollableContainer).xdb#xpointer(/WidgetScrollableContainer)" />
+		<Item href="Themes/Classic/AceGUIScrollStatic3.(WidgetScrollableContainer).xdb#xpointer(/WidgetScrollableContainer)" />
+	</Children>
+	<Placement>
+		<X><Align>WIDGET_ALIGN_BOTH</Align><Pos>0</Pos><HighPos>0</HighPos><Size>0</Size></X>
+		<Y><Align>WIDGET_ALIGN_BOTH</Align><Pos>0</Pos><HighPos>0</HighPos><Size>0</Size></Y>
+	</Placement>
+	<Visible>true</Visible>
+	<Enabled>true</Enabled>
+	<TransparentInput>false</TransparentInput>
+	<PickChildrenOnly>true</PickChildrenOnly>
+</WidgetPanel>

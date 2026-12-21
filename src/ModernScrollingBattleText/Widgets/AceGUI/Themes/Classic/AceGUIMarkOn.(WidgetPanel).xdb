@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- The tick of a checked CheckBox, drawn over the MarkBox square. Hidden by
+     default; the backend shows it while the "mark" slot is non-empty. -->
+<WidgetPanel>
+	<Name>MarkOn</Name>
+	<Priority>4</Priority>
+	<BackLayer href="Textures/AceSkinCheckMark.(WidgetLayerSimpleTexture).xdb" />
+	<Placement>
+		<QuantumScale>false</QuantumScale>
+		<X><Align>WIDGET_ALIGN_LOW</Align><Pos>3</Pos><HighPos>0</HighPos><Size>16</Size></X>
+		<Y><Align>WIDGET_ALIGN_CENTER</Align><Pos>0</Pos><HighPos>0</HighPos><Size>16</Size></Y>
+	</Placement>
+	<Visible>false</Visible>
+	<Enabled>true</Enabled>
+	<TransparentInput>true</TransparentInput>
+	<PickChildrenOnly>false</PickChildrenOnly>
+</WidgetPanel>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- Pooled STATIC scroll container (CoolBuffs OptionsContainer pattern). ScrollFrame
+     binds one of these via GetChildChecked (NEVER cloned — clones don't drag) and
+     positions it absolutely over the window. The Placement below is just a default;
+     the backend overrides pos+size per use. Native glide scrollBar = drag+wheel+btns. -->
+<WidgetScrollableContainer>
+	<Name>AceGUIScrollStatic2_ElvUI</Name>
+	<Priority>200</Priority>
+	<scrollBar href="AceGUIVisBar.(WidgetGlideScrollBar).xdb" />
+	<elementsInterval>0</elementsInterval>
+	<border href="AceGUIScrollBorder.(WidgetPanel).xdb" />
+	<widgetsArrangement>WIDGETS_ARRANGEMENT_T2B</widgetsArrangement>
+	<Placement>
+		<X><Align>WIDGET_ALIGN_LOW</Align><Pos>640</Pos><Size>280</Size></X>
+		<Y><Align>WIDGET_ALIGN_LOW</Align><Pos>120</Pos><Size>360</Size></Y>
+	</Placement>
+	<Visible>false</Visible>
+</WidgetScrollableContainer>

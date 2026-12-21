@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<WidgetButton>
+	<Name>ConfigBtn</Name>
+	<Placement>
+		<X><Align>WIDGET_ALIGN_LOW</Align><Pos>12</Pos><HighPos>12</HighPos><Size>246</Size></X>
+		<Y><Align>WIDGET_ALIGN_LOW</Align><Pos>0</Pos><HighPos>0</HighPos><Size>24</Size></Y>
+	</Placement>
+	<Visible>false</Visible>
+	<TextTag>button_label</TextTag>
+	<TextStyle>
+		<ellipsis>true</ellipsis>
+		<Align>ALIGNY_MIDDLE</Align>
+	</TextStyle>
+	<Variants>
+		<Item>
+			<Reaction>msbt_cfg_row</Reaction>
+			<ReactionRightClick>msbt_cfg_row_rmb</ReactionRightClick>
+			<ReactionOnUp>true</ReactionOnUp>
+			<TextFileRef href="CfgFmt.txt" />
+			<StateNormal>
+				<FormatFileRef href="CfgFmt.txt" />
+			</StateNormal>
+		</Item>
+	</Variants>
+</WidgetButton>

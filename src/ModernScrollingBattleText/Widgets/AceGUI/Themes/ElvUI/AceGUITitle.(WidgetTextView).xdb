@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<WidgetTextView>
+	<Name>Title</Name>
+	<Priority>20</Priority>
+	<Placement>
+		<QuantumScale>false</QuantumScale>
+		<X><Align>WIDGET_ALIGN_BOTH</Align><Pos>6</Pos><HighPos>6</HighPos><Size>0</Size></X>
+		<Y><Align>WIDGET_ALIGN_LOW</Align><Pos>4</Pos><HighPos>0</HighPos><Size>20</Size></Y>
+	</Placement>
+	<Visible>true</Visible>
+	<Enabled>true</Enabled>
+	<TransparentInput>true</TransparentInput>
+	<FormatFileRef href="AceGUITitle.txt" />
+	<TextStyle>
+		<wrapText>false</wrapText>
+		<ellipsis>true</ellipsis>
+		<Align>ALIGNY_MIDDLE</Align>
+	</TextStyle>
+</WidgetTextView>

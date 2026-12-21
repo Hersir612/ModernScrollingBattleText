@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- Rule under a Frame's title bar (sits on the DragBar's lower edge). Purely
+     decorative: TransparentInput so it never takes the drag or a click. -->
+<WidgetPanel>
+	<Name>Divider</Name>
+	<Priority>19</Priority>
+	<BackLayer href="AceGUISteelLine.(WidgetLayerSimpleTexture).xdb" />
+	<Placement>
+		<QuantumScale>false</QuantumScale>
+		<X><Align>WIDGET_ALIGN_BOTH</Align><Pos>6</Pos><HighPos>6</HighPos><Size>0</Size></X>
+		<Y><Align>WIDGET_ALIGN_LOW</Align><Pos>26</Pos><HighPos>0</HighPos><Size>1</Size></Y>
+	</Placement>
+	<Visible>true</Visible>
+	<Enabled>true</Enabled>
+	<TransparentInput>true</TransparentInput>
+	<PickChildrenOnly>false</PickChildrenOnly>
+</WidgetPanel>

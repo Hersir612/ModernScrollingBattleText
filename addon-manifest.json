@@ -1,0 +1,53 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Allods-Open-Addons/registry/main/schemas/1.0.0/addon-manifest.schema.json",
+  "schema": {
+    "version": "1.0.0"
+  },
+  "name": "ModernScrollingBattleText",
+  "status": "stable",
+  "authors": [
+    {
+      "name": "Hersir",
+      "github": "Hersir612"
+    }
+  ],
+  "license": {
+    "id": "GPL-3.0-or-later",
+    "file": "LICENSE"
+  },
+  "description": {
+    "short": {
+      "ru": "Бегущий боевой текст с настройками зон, урона, лечения и уведомлений.",
+      "eng": "Scrolling combat text with customizable areas for damage, healing and notifications."
+    },
+    "full": {
+      "ru": "docs/usage.md",
+      "eng": "docs/usage.en.md"
+    }
+  },
+  "tags": [
+    {
+      "ru": "бой",
+      "eng": "combat"
+    },
+    {
+      "ru": "интерфейс",
+      "eng": "interface"
+    }
+  ],
+  "assets": {
+    "images": {
+      "main": "docs/screenshot.png"
+    },
+    "docs": {
+      "readme": "README.md"
+    }
+  },
+  "changelog": {
+    "ru": "CHANGELOG.md"
+  },
+  "release": {
+    "asset": "ModernScrollingBattleText.pak"
+  },
+  "configs": []
+}

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- Tooltip title row: gold, left-aligned, single line at the top of the box. -->
+<WidgetTextView>
+	<Name>Title</Name>
+	<Priority>2</Priority>
+	<Placement>
+		<QuantumScale>false</QuantumScale>
+		<X><Align>WIDGET_ALIGN_BOTH</Align><Pos>8</Pos><HighPos>8</HighPos><Size>0</Size></X>
+		<Y><Align>WIDGET_ALIGN_LOW</Align><Pos>6</Pos><HighPos>0</HighPos><Size>18</Size></Y>
+	</Placement>
+	<Visible>true</Visible>
+	<Enabled>true</Enabled>
+	<TransparentInput>true</TransparentInput>
+	<FormatFileRef href="AceGUITipTitle.txt" />
+	<TextStyle>
+		<wrapText>false</wrapText>
+		<ellipsis>true</ellipsis>
+		<Align>ALIGNY_MIDDLE</Align>
+	</TextStyle>
+</WidgetTextView>

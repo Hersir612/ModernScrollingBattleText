@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- The colour square on the right of a ColorPicker row. Its EmptyScalingLayer is
+     tinted to the current colour via SetBackgroundColor. TransparentInput=true so
+     clicks fall through to the parent row button (which opens the picker). -->
+<WidgetPanel>
+	<Name>Swatch</Name>
+	<Priority>11</Priority>
+	<BackLayer href="/Mods/SampleCommon/Elements/Corks/EmptyScalingLayer.(WidgetLayerSimpleTexture).xdb" />
+	<Placement>
+		<X><Align>WIDGET_ALIGN_HIGH</Align><Pos>2</Pos><HighPos>2</HighPos><Size>36</Size></X>
+		<Y><Align>WIDGET_ALIGN_BOTH</Align><Pos>3</Pos><HighPos>3</HighPos></Y>
+	</Placement>
+	<Visible>true</Visible>
+	<Enabled>true</Enabled>
+	<TransparentInput>true</TransparentInput>
+	<PickChildrenOnly>false</PickChildrenOnly>
+</WidgetPanel>

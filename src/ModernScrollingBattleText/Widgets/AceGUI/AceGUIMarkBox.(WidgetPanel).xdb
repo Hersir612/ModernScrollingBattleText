@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- The visible square of a CheckBox: an inset dark box texture, always shown. The
+     tick is the sibling MarkOn panel, which the backend shows or hides (writeSlot,
+     "mark" slot). A textured layer renders by itself, so the box is never tinted
+     with SetBackgroundColor. TransparentInput=true so clicks pass to the CheckBox
+     button. -->
+<WidgetPanel>
+	<Name>MarkBox</Name>
+	<Priority>3</Priority>
+	<BackLayer href="Textures/AceSkinCheckBox.(WidgetLayerSimpleTexture).xdb" />
+	<Placement>
+		<QuantumScale>false</QuantumScale>
+		<X><Align>WIDGET_ALIGN_LOW</Align><Pos>3</Pos><HighPos>0</HighPos><Size>16</Size></X>
+		<Y><Align>WIDGET_ALIGN_CENTER</Align><Pos>0</Pos><HighPos>0</HighPos><Size>16</Size></Y>
+	</Placement>
+	<Visible>true</Visible>
+	<Enabled>true</Enabled>
+	<TransparentInput>true</TransparentInput>
+	<PickChildrenOnly>false</PickChildrenOnly>
+</WidgetPanel>

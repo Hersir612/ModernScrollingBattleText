@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- The inner WidgetEditLine of AceGUIEditBox. No cursor/selection layers (visible
+     cursor needs extra textures; typing still works) — v1 degradation. -->
+<WidgetEditLine>
+	<Name>Edit_ElvUI</Name>
+	<Priority>5</Priority>
+	<Children />
+	<BackLayer href="" />
+	<Placement>
+		<X><Align>WIDGET_ALIGN_BOTH</Align><Pos>4</Pos><HighPos>28</HighPos><Size>0</Size></X>
+		<Y><Align>WIDGET_ALIGN_BOTH</Align><Pos>18</Pos><HighPos>2</HighPos><Size>0</Size></Y>
+	</Placement>
+	<Visible>false</Visible>
+	<Enabled>true</Enabled>
+	<TransparentInput>false</TransparentInput>
+	<PickChildrenOnly>false</PickChildrenOnly>
+	<Cursor1Layer href="AceGUICursor1.(WidgetLayerSimpleTexture).xdb#xpointer(/WidgetLayerSimpleTexture)" />
+	<Cursor2Layer href="AceGUICursor2.(WidgetLayerSimpleTexture).xdb#xpointer(/WidgetLayerSimpleTexture)" />
+	<CursorWidth>2</CursorWidth>
+	<CursorChangeTimeMs>500</CursorChangeTimeMs>
+	<ReactionEsc>acegui_edit_esc</ReactionEsc>
+	<ReactionEnter>acegui_edit_enter</ReactionEnter>
+	<ReactionChanged>acegui_edit_changed</ReactionChanged>
+	<selectionLayer href="AceGUISelect.(WidgetLayerSimpleTexture).xdb#xpointer(/WidgetLayerSimpleTexture)" />
+	<TextStyle>
+		<multiline>false</multiline>
+		<wrapText>false</wrapText>
+		<showClippedSymbol>false</showClippedSymbol>
+		<showClippedLine>true</showClippedLine>
+		<lineSpacing>0</lineSpacing>
+		<ellipsis>true</ellipsis>
+		<Align>ALIGNY_MIDDLE</Align>
+	</TextStyle>
+	<isPassword>false</isPassword>
+	<maxSymbolsCount>-1</maxSymbolsCount>
+</WidgetEditLine>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--
+  ScrollIcon — иконка способности/баффа. Это РЕБЁНОК ScrollTextProto, поэтому
+  клонируется и движется вместе с бегущей строкой (move-эффект родителя тянет
+  детей). ВНИМАНИЕ: SetFade на родителя НЕ распространяется на детей — иконке
+  Animations.Display заводит отдельный PlayFadeEffect. BackLayer — пустой
+  WidgetLayerSimpleTexture; реальная картинка ставится в рантайме через
+  SetBackgroundTexture (spellLib.GetIcon / GetBuffInfo().texture).
+  Сидит слева от бокса строки; скрыт по умолчанию (показываем при наличии текстуры).
+-->
+<WidgetPanel>
+	<Name>ScrollIcon</Name>
+	<Priority>2</Priority>
+	<BackLayer href="Blank.(WidgetLayerSimpleTexture).xdb" />
+	<Placement>
+		<QuantumScale>false</QuantumScale>
+		<X>
+			<Align>WIDGET_ALIGN_LOW</Align>
+			<Sizing>WIDGET_SIZING_DEFAULT</Sizing>
+			<Pos>-24</Pos>
+			<HighPos>0</HighPos>
+			<Size>20</Size>
+		</X>
+		<Y>
+			<Align>WIDGET_ALIGN_LOW</Align>
+			<Sizing>WIDGET_SIZING_DEFAULT</Sizing>
+			<Pos>4</Pos>
+			<HighPos>0</HighPos>
+			<Size>20</Size>
+		</Y>
+	</Placement>
+	<Visible>false</Visible>
+	<Enabled>true</Enabled>
+	<TransparentInput>true</TransparentInput>
+	<PickChildrenOnly>true</PickChildrenOnly>
+</WidgetPanel>

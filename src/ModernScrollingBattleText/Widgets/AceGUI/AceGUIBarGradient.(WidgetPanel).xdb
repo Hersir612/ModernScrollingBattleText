@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- Statusbar overlay (pronounced vertical gradient): light at the top edge, darker
+     towards the bottom, drawn OVER a bar the consumer colours itself (the
+     TetraMeter bar look). Registered with LibSharedMedia as a "statusbar"; a consumer
+     clones it into its own bar via Backend:GetStatusbarDesc(key) and shows it.
+     Fills its parent; TransparentInput so the bar underneath keeps the mouse. -->
+<WidgetPanel>
+	<Name>AceGUIBarGradient</Name>
+	<Priority>5</Priority>
+	<BackLayer href="Textures/AceBarGradient.(WidgetLayerSimpleTexture).xdb" />
+	<Placement>
+		<QuantumScale>false</QuantumScale>
+		<X><Align>WIDGET_ALIGN_BOTH</Align><Pos>0</Pos><HighPos>0</HighPos><Size>0</Size></X>
+		<Y><Align>WIDGET_ALIGN_BOTH</Align><Pos>0</Pos><HighPos>0</HighPos><Size>0</Size></Y>
+	</Placement>
+	<Visible>false</Visible>
+	<Enabled>true</Enabled>
+	<TransparentInput>true</TransparentInput>
+	<PickChildrenOnly>false</PickChildrenOnly>
+</WidgetPanel>

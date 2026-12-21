@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- Slider's max-value caption (ElvUI style): bottom-right, right-aligned grey.
+     Static child; the backend fills its text from the slider's range (SetSliderRange).
+     Anchored to the bottom edge (Y HIGH) so it stays on the value row at any height. -->
+<WidgetTextView>
+	<Name>MaxLabel</Name>
+	<Priority>10</Priority>
+	<Placement>
+		<QuantumScale>false</QuantumScale>
+		<X><Align>WIDGET_ALIGN_HIGH</Align><Pos>4</Pos><HighPos>4</HighPos><Size>46</Size></X>
+		<Y><Align>WIDGET_ALIGN_HIGH</Align><Pos>0</Pos><HighPos>0</HighPos><Size>16</Size></Y>
+	</Placement>
+	<Visible>true</Visible>
+	<Enabled>true</Enabled>
+	<TransparentInput>true</TransparentInput>
+	<FormatFileRef href="AceGUITextRight.txt" />
+	<TextStyle>
+		<wrapText>false</wrapText>
+		<ellipsis>true</ellipsis>
+		<Align>ALIGNY_MIDDLE</Align>
+	</TextStyle>
+</WidgetTextView>

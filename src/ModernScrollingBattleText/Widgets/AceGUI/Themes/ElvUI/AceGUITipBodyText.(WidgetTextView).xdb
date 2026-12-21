@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- Tooltip body: light-grey, left-aligned, wrapping. Fills from below the title
+     to the bottom of the box (Y stretches with the panel height the backend sets).
+     Empty when the option has no desc -> the box is sized to the title alone. -->
+<WidgetTextView>
+	<Name>Body</Name>
+	<Priority>2</Priority>
+	<Placement>
+		<QuantumScale>false</QuantumScale>
+		<X><Align>WIDGET_ALIGN_BOTH</Align><Pos>8</Pos><HighPos>8</HighPos><Size>0</Size></X>
+		<Y><Align>WIDGET_ALIGN_BOTH</Align><Pos>26</Pos><HighPos>6</HighPos><Size>0</Size></Y>
+	</Placement>
+	<Visible>true</Visible>
+	<Enabled>true</Enabled>
+	<TransparentInput>true</TransparentInput>
+	<FormatFileRef href="AceGUIText.txt" />
+	<TextStyle>
+		<!-- wrapText only takes effect on a MULTILINE control (the engine's wrap flag is
+		     "только для многострочных контролов") — without multiline the desc stays
+		     one line and clips at the box edge. The backend sets both again through
+		     SetTextStyle as insurance (client 18.0). -->
+		<multiline>true</multiline>
+		<wrapText>true</wrapText>
+		<ellipsis>false</ellipsis>
+		<Align>ALIGNY_TOP</Align>
+	</TextStyle>
+</WidgetTextView>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- Slider (ElvUI 3-row layout): centered gold Label (top), DiscreteSlider Bar
+     (middle), and a value row (bottom) = MinLabel (left) / Value editline (centre) /
+     MaxLabel (right). Label/MinLabel/MaxLabel are static TextView children (they
+     survive a panel clone); the Bar and Value are cloned dynamically by the backend
+     (composeWidget) because a DiscreteSlider/EditLine does not survive a panel clone. -->
+<WidgetPanel>
+	<Name>AceGUISlider</Name>
+	<Priority>4</Priority>
+	<Children>
+		<Item href="AceGUISliderLabel.(WidgetTextView).xdb" />
+		<Item href="AceGUISliderMin.(WidgetTextView).xdb" />
+		<Item href="AceGUISliderMax.(WidgetTextView).xdb" />
+	</Children>
+	<BackLayer href="/Mods/SampleCommon/Elements/Corks/EmptyScalingLayer.(WidgetLayerSimpleTexture).xdb" />
+	<Placement>
+		<QuantumScale>false</QuantumScale>
+		<X><Align>WIDGET_ALIGN_LOW</Align><Pos>0</Pos><HighPos>0</HighPos><Size>200</Size></X>
+		<Y><Align>WIDGET_ALIGN_LOW</Align><Pos>0</Pos><HighPos>0</HighPos><Size>50</Size></Y>
+	</Placement>
+	<Visible>false</Visible>
+	<Enabled>true</Enabled>
+	<TransparentInput>false</TransparentInput>
+	<PickChildrenOnly>false</PickChildrenOnly>
+	<reactionOnPointing>acegui_tip</reactionOnPointing>
+</WidgetPanel>

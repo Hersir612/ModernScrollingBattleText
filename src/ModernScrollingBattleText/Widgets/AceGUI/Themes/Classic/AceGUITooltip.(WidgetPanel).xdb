@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- Floating hover tooltip (ElvUI style): a dark box with a gold Title (the
+     option's full name — useful when the on-screen label was ellipsised) and a
+     light-grey wrapping Body (the option's desc). The backend clones ONE of these
+     into the host, fills Title/Body, sizes the panel to the text and positions it
+     at the cursor on reactionOnPointing. High Priority so it floats above the
+     window; TransparentInput so it never eats clicks or its own hover. -->
+<WidgetPanel>
+	<Name>AceGUITooltip_Classic</Name>
+	<Priority>9500</Priority>
+	<Children>
+		<Item href="AceGUITipTitleText.(WidgetTextView).xdb" />
+		<Item href="AceGUITipBodyText.(WidgetTextView).xdb" />
+	</Children>
+	<BackLayer href="Textures/AceSkinWindow.(WidgetLayerTiledTexture).xdb" />
+	<Placement>
+		<QuantumScale>false</QuantumScale>
+		<X><Align>WIDGET_ALIGN_LOW</Align><Pos>0</Pos><HighPos>0</HighPos><Size>300</Size></X>
+		<Y><Align>WIDGET_ALIGN_LOW</Align><Pos>0</Pos><HighPos>0</HighPos><Size>60</Size></Y>
+	</Placement>
+	<Visible>false</Visible>
+	<Enabled>true</Enabled>
+	<TransparentInput>true</TransparentInput>
+	<PickChildrenOnly>false</PickChildrenOnly>
+</WidgetPanel>

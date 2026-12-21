@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- decButton (top) of the discrete overlay. A steel plate with an arrow
+     (Textures/AceSkinScrollUp), brightened on hover. Geometry mirrors Universe ButtonUp. -->
+<WidgetButton>
+	<Name />
+	<Priority>8</Priority>
+	<Placement>
+		<X><Align>WIDGET_ALIGN_CENTER</Align><Size>20</Size></X>
+		<Y><Align>WIDGET_ALIGN_LOW</Align><HighPos>0</HighPos><Size>20</Size></Y>
+	</Placement>
+	<Visible>true</Visible>
+	<IgnoreDblClick>true</IgnoreDblClick>
+	<Variants>
+		<Item>
+			<LayerHighlight href="AceGUIRowHi.(WidgetLayerSimpleTexture).xdb" />
+			<StateNormal><LayerMain href="Textures/AceSkinScrollUp.(WidgetLayerSimpleTexture).xdb" /></StateNormal>
+			<StatePushed><LayerMain href="Textures/AceSkinScrollUp.(WidgetLayerSimpleTexture).xdb" /></StatePushed>
+			<PushedOffset x="0" y="1" />
+		</Item>
+	</Variants>
+</WidgetButton>

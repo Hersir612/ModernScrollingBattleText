@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- ColorPicker row: a clickable button (whole row opens the picker) carrying the
+     option Label + the colour Swatch. Modelled on AceGUICheckBox. -->
+<WidgetButton>
+	<Name>AceGUIColorPicker</Name>
+	<Priority>5</Priority>
+	<Children>
+		<Item href="AceGUIColorLabel.(WidgetTextView).xdb" />
+		<Item href="AceGUIColorSwatch.(WidgetPanel).xdb" />
+	</Children>
+	<BackLayer href="/Mods/SampleCommon/Elements/Corks/EmptyScalingLayer.(WidgetLayerSimpleTexture).xdb" />
+	<Placement>
+		<QuantumScale>false</QuantumScale>
+		<X><Align>WIDGET_ALIGN_LOW</Align><Pos>0</Pos><HighPos>0</HighPos><Size>200</Size></X>
+		<Y><Align>WIDGET_ALIGN_LOW</Align><Pos>0</Pos><HighPos>0</HighPos><Size>24</Size></Y>
+	</Placement>
+	<Visible>false</Visible>
+	<Enabled>true</Enabled>
+	<TransparentInput>false</TransparentInput>
+	<PickChildrenOnly>false</PickChildrenOnly>
+	<reactionOnPointing>acegui_tip</reactionOnPointing>
+	<IgnoreDblClick>true</IgnoreDblClick>
+	<Variants>
+		<Item>
+			<Reaction>acegui_color_click</Reaction>
+			<ReactionOnUp>true</ReactionOnUp>
+		</Item>
+	</Variants>
+	<useDefaultSounds>true</useDefaultSounds>
+</WidgetButton>

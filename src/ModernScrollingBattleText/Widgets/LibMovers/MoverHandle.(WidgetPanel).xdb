@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<WidgetPanel>
+	<Name>MoverHandle</Name>
+	<Priority>8995</Priority>
+	<Children>
+		<Item href="MoverLabel.(WidgetTextView).xdb" />
+	</Children>
+	<BackLayer href="/Mods/SampleCommon/Elements/Corks/EmptyScalingLayer.(WidgetLayerSimpleTexture).xdb" />
+	<Placement>
+		<QuantumScale>false</QuantumScale>
+		<X><Align>WIDGET_ALIGN_LOW_ABS</Align><Pos>0</Pos><HighPos>0</HighPos><Size>100</Size></X>
+		<Y><Align>WIDGET_ALIGN_LOW_ABS</Align><Pos>0</Pos><HighPos>0</HighPos><Size>30</Size></Y>
+	</Placement>
+	<Visible>false</Visible>
+	<Enabled>true</Enabled>
+	<TransparentInput>false</TransparentInput>
+	<PickChildrenOnly>false</PickChildrenOnly>
+	<clipContent>false</clipContent>
+	<ReactionRightClick>lib_mover_options</ReactionRightClick>
+</WidgetPanel>

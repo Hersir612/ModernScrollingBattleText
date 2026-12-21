@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- EditBox = holder panel + label (top) + WidgetEditLine + confirm button.
+     A WidgetEditLine cannot be a direct child of a WidgetForm, but it is fine as a
+     child of this Panel holder (the holder is what AceGUI parents into the window). -->
+<WidgetPanel>
+	<Name>AceGUIEditBox</Name>
+	<Priority>4</Priority>
+	<!-- NOTE: the WidgetEditLine is NOT a static child here — it does not survive
+	     CreateChildByDesc when nested in a cloned panel. The backend clones it
+	     dynamically into this holder (see composeWidget). Label + OkBtn clone fine. -->
+	<Children>
+		<Item href="AceGUIEditLabel.(WidgetTextView).xdb" />
+		<Item href="AceGUIField.(WidgetPanel).xdb" />
+		<Item href="AceGUIEditOk.(WidgetButton).xdb" />
+	</Children>
+	<BackLayer href="/Mods/SampleCommon/Elements/Corks/EmptyScalingLayer.(WidgetLayerSimpleTexture).xdb" />
+	<Placement>
+		<QuantumScale>false</QuantumScale>
+		<X><Align>WIDGET_ALIGN_LOW</Align><Pos>0</Pos><HighPos>0</HighPos><Size>200</Size></X>
+		<Y><Align>WIDGET_ALIGN_LOW</Align><Pos>0</Pos><HighPos>0</HighPos><Size>42</Size></Y>
+	</Placement>
+	<Visible>false</Visible>
+	<Enabled>true</Enabled>
+	<TransparentInput>false</TransparentInput>
+	<PickChildrenOnly>false</PickChildrenOnly>
+	<reactionOnPointing>acegui_tip</reactionOnPointing>
+</WidgetPanel>

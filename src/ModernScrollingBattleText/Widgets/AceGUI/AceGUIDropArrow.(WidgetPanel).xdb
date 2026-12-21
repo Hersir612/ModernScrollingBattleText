@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- Arrow icon at the right end of a Dropdown trigger: a 16x16 texture shown 1:1.
+     TransparentInput so the click reaches the trigger button. -->
+<WidgetPanel>
+	<Name>Arrow</Name>
+	<Priority>10</Priority>
+	<BackLayer href="Textures/AceSkinArrow.(WidgetLayerSimpleTexture).xdb" />
+	<Placement>
+		<QuantumScale>false</QuantumScale>
+		<X><Align>WIDGET_ALIGN_HIGH</Align><Pos>3</Pos><HighPos>3</HighPos><Size>16</Size></X>
+		<Y><Align>WIDGET_ALIGN_CENTER</Align><Pos>0</Pos><HighPos>0</HighPos><Size>16</Size></Y>
+	</Placement>
+	<Visible>true</Visible>
+	<Enabled>true</Enabled>
+	<TransparentInput>true</TransparentInput>
+	<PickChildrenOnly>false</PickChildrenOnly>
+</WidgetPanel>

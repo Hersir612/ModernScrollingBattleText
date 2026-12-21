@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- The inner MULTILINE editor of AceGUIMultiEditBox. This is a WidgetEditBox (the
+     engine's multiline text-input widget — WidgetEditLine is single-line and never
+     inserts a newline on Enter). Cloned dynamically into the holder by the backend.
+     Enter inserts a newline natively; the value is committed by the holder's OkBtn. -->
+<WidgetEditBox>
+	<Name>MultiEdit_Classic</Name>
+	<Priority>5</Priority>
+	<Children />
+	<BackLayer href="" />
+	<Placement>
+		<X><Align>WIDGET_ALIGN_BOTH</Align><Pos>4</Pos><HighPos>4</HighPos><Size>0</Size></X>
+		<Y><Align>WIDGET_ALIGN_BOTH</Align><Pos>18</Pos><HighPos>28</HighPos><Size>0</Size></Y>
+	</Placement>
+	<Visible>false</Visible>
+	<Enabled>true</Enabled>
+	<TransparentInput>false</TransparentInput>
+	<PickChildrenOnly>false</PickChildrenOnly>
+	<Cursor1Layer href="AceGUICursor1.(WidgetLayerSimpleTexture).xdb#xpointer(/WidgetLayerSimpleTexture)" />
+	<Cursor2Layer href="AceGUICursor2.(WidgetLayerSimpleTexture).xdb#xpointer(/WidgetLayerSimpleTexture)" />
+	<CursorWidth>2</CursorWidth>
+	<CursorChangeTimeMs>500</CursorChangeTimeMs>
+	<ReactionEsc>acegui_edit_esc</ReactionEsc>
+	<selectionLayer href="AceGUISelect.(WidgetLayerSimpleTexture).xdb#xpointer(/WidgetLayerSimpleTexture)" />
+	<TextStyle>
+		<multiline>true</multiline>
+		<wrapText>true</wrapText>
+		<showClippedSymbol>false</showClippedSymbol>
+		<showClippedLine>true</showClippedLine>
+		<lineSpacing>0</lineSpacing>
+		<ellipsis>false</ellipsis>
+		<Align>ALIGNY_TOP</Align>
+	</TextStyle>
+	<maxSymbolsCount>-1</maxSymbolsCount>
+</WidgetEditBox>

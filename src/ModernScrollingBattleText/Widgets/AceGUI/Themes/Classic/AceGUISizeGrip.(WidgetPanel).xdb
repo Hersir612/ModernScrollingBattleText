@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- Bottom-right resize grip for a Frame: a 16x16 corner icon shown 1:1. Drag-only
+     DnD handle like the DragBar: the backend registers it and the DnD handlers branch
+     move-vs-size on which handle was picked. -->
+<WidgetPanel>
+	<Name>SizeGrip</Name>
+	<Priority>7</Priority>
+	<BackLayer href="Textures/AceSkinGrip.(WidgetLayerSimpleTexture).xdb" />
+	<Placement>
+		<QuantumScale>false</QuantumScale>
+		<X><Align>WIDGET_ALIGN_HIGH</Align><Pos>2</Pos><HighPos>2</HighPos><Size>16</Size></X>
+		<Y><Align>WIDGET_ALIGN_HIGH</Align><Pos>2</Pos><HighPos>2</HighPos><Size>16</Size></Y>
+	</Placement>
+	<Visible>true</Visible>
+	<Enabled>true</Enabled>
+	<TransparentInput>false</TransparentInput>
+	<PickChildrenOnly>false</PickChildrenOnly>
+</WidgetPanel>

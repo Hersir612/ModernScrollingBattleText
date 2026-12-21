@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- MultiLineEditBox = holder panel + label (top) + multiline WidgetEditLine + confirm
+     button (bottom-right). The MultiEdit is cloned dynamically by the backend (an
+     editline doesn't survive CreateChildByDesc as a static child of a cloned panel);
+     Label + OkBtn clone fine as static children. -->
+<WidgetPanel>
+	<Name>AceGUIMultiEditBox_ElvUI</Name>
+	<Priority>4</Priority>
+	<Children>
+		<Item href="AceGUIEditLabel.(WidgetTextView).xdb" />
+		<Item href="AceGUIFieldMulti.(WidgetPanel).xdb" />
+		<Item href="AceGUIMultiOk.(WidgetButton).xdb" />
+	</Children>
+	<BackLayer href="/Mods/SampleCommon/Elements/Corks/EmptyScalingLayer.(WidgetLayerSimpleTexture).xdb" />
+	<Placement>
+		<QuantumScale>false</QuantumScale>
+		<X><Align>WIDGET_ALIGN_LOW</Align><Pos>0</Pos><HighPos>0</HighPos><Size>200</Size></X>
+		<Y><Align>WIDGET_ALIGN_LOW</Align><Pos>0</Pos><HighPos>0</HighPos><Size>120</Size></Y>
+	</Placement>
+	<Visible>false</Visible>
+	<Enabled>true</Enabled>
+	<TransparentInput>false</TransparentInput>
+	<PickChildrenOnly>false</PickChildrenOnly>
+	<reactionOnPointing>acegui_tip</reactionOnPointing>
+</WidgetPanel>

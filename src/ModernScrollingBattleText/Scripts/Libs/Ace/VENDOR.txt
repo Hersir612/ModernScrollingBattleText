@@ -1,0 +1,13 @@
+LibAce-Allods vendored copy
+source: LibAce-Allods
+commit: f6622218ace5d588655bc7c7eaea874c773e6aa5 (tag v2.2.2)
+synced: 2026-12-13
+subset: full, 25 Lua files in AddonDesc order
+
+Copy Libs/*.lua recursively, preserving paths. Mirror the complete
+Libs/AceGUI-Allods/Widgets tree into the addon's Widgets/AceGUI directory
+(527 files, including Classic and ElvUI). Remove obsolete resources and
+keep a single copy outside Scripts. Retain all themes and textures.
+
+Run scripts/test.sh after a sync. tests/acegui.lua loads all scripts in
+manifest order and exercises the real dialog and backend with mock widgets.

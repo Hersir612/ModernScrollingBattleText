@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--
+  ScrollTextProto — ПРОТОТИП бегущей строки. В рантайме его desc кэшируется
+  (GetWidgetDesc) и прячется (Show false), а реальные строки — клоны через
+  CreateChildByDesc. FormatFileRef обязателен, иначе текст не рендерится.
+  Цвет задаётся в рантайме через SetClassVal("color", "ColorRed"/...).
+-->
+<WidgetTextView>
+	<Name>ScrollTextProto</Name>
+	<Priority>1</Priority>
+	<Children>
+		<Item href="ScrollIcon.(WidgetPanel).xdb" />
+	</Children>
+	<Placement>
+		<QuantumScale>false</QuantumScale>
+		<X>
+			<Align>WIDGET_ALIGN_LOW</Align>
+			<Sizing>WIDGET_SIZING_DEFAULT</Sizing>
+			<Pos>0</Pos>
+			<HighPos>0</HighPos>
+			<Size>300</Size>
+		</X>
+		<Y>
+			<Align>WIDGET_ALIGN_LOW</Align>
+			<Sizing>WIDGET_SIZING_DEFAULT</Sizing>
+			<Pos>0</Pos>
+			<HighPos>0</HighPos>
+			<Size>28</Size>
+		</Y>
+	</Placement>
+	<Visible>true</Visible>
+	<Enabled>true</Enabled>
+	<TransparentInput>true</TransparentInput>
+	<FormatFileRef href="ScrollFmt.txt" />
+	<TextStyle>
+		<wrapText>false</wrapText>
+		<ellipsis>false</ellipsis>
+		<Align>ALIGNY_MIDDLE</Align>
+	</TextStyle>
+</WidgetTextView>

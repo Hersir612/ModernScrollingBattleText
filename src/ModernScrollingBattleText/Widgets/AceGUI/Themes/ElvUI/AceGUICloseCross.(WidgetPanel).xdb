@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- Cross icon of the Frame close button: a 16x16 texture shown 1:1, centred on the
+     20x20 button. TransparentInput so the click reaches the button. -->
+<WidgetPanel>
+	<Name>Cross</Name>
+	<Priority>10</Priority>
+	<BackLayer href="Textures/AceSkinCross.(WidgetLayerSimpleTexture).xdb" />
+	<Placement>
+		<QuantumScale>false</QuantumScale>
+		<X><Align>WIDGET_ALIGN_CENTER</Align><Pos>0</Pos><HighPos>0</HighPos><Size>16</Size></X>
+		<Y><Align>WIDGET_ALIGN_CENTER</Align><Pos>0</Pos><HighPos>0</HighPos><Size>16</Size></Y>
+	</Placement>
+	<Visible>true</Visible>
+	<Enabled>true</Enabled>
+	<TransparentInput>true</TransparentInput>
+	<PickChildrenOnly>false</PickChildrenOnly>
+</WidgetPanel>

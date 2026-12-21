@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<UITexture>
+	<mipSW>-1</mipSW>
+	<mipsNumber>1</mipsNumber>
+	<generateMipChain>false</generateMipChain>
+	<type>DXT5</type>
+	<width>32</width>
+	<height>8</height>
+	<realWidth>32</realWidth>
+	<realHeight>8</realHeight>
+	<disableLODControl>false</disableLODControl>
+	<alphaTex>true</alphaTex>
+	<binaryFileSize>41</binaryFileSize>
+	<binaryFile href="AceSkinScrollTrack.(UITexture).bin" />
+	<binaryFileSize2>0</binaryFileSize2>
+	<binaryFile2 href="" />
+	<wrap>false</wrap>
+	<atlasPart>false</atlasPart>
+	<isRealTimeLoading>false</isRealTimeLoading>
+	<pool>UNDEFINED</pool>
+</UITexture>

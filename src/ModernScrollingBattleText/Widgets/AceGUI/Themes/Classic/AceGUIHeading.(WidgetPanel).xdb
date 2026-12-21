@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- Section heading: centred text flanked by two short rules (the TetraMeter
+     section-title look; upstream AceGUI's Heading draws lines too). With no text the
+     backend stretches LineL into one full-width separator. No BackLayer and
+     TransparentInput: a heading is never pickable. -->
+<WidgetPanel>
+	<Name>AceGUIHeading_Classic</Name>
+	<Priority>10</Priority>
+	<Children>
+		<Item href="AceGUIHeadingText.(WidgetTextView).xdb" />
+		<Item href="AceGUIHeadingLineL.(WidgetPanel).xdb" />
+		<Item href="AceGUIHeadingLineR.(WidgetPanel).xdb" />
+	</Children>
+	<Placement>
+		<QuantumScale>false</QuantumScale>
+		<X><Align>WIDGET_ALIGN_LOW</Align><Pos>0</Pos><HighPos>0</HighPos><Size>260</Size></X>
+		<Y><Align>WIDGET_ALIGN_LOW</Align><Pos>0</Pos><HighPos>0</HighPos><Size>24</Size></Y>
+	</Placement>
+	<Visible>false</Visible>
+	<Enabled>true</Enabled>
+	<TransparentInput>true</TransparentInput>
+	<PickChildrenOnly>false</PickChildrenOnly>
+</WidgetPanel>

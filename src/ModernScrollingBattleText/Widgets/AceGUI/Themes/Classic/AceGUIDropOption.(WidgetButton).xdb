@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- A dropdown option row. Cloned into the popup per list entry. In multiselect
+     mode every row shows a check box (MarkBox) with a tick (MarkOn) when picked; in
+     single-select mode only the current value carries the tick. -->
+<WidgetButton>
+	<Name>AceGUIDropOption_Classic</Name>
+	<Priority>5</Priority>
+	<Children>
+		<Item href="AceGUIDropMarkBox.(WidgetPanel).xdb" />
+		<Item href="AceGUIMarkOn.(WidgetPanel).xdb" />
+		<Item href="AceGUIDropOptLabel.(WidgetTextView).xdb" />
+	</Children>
+	<BackLayer href="/Mods/SampleCommon/Elements/Corks/EmptyScalingLayer.(WidgetLayerSimpleTexture).xdb" />
+	<Placement>
+		<QuantumScale>false</QuantumScale>
+		<X><Align>WIDGET_ALIGN_LOW</Align><Pos>0</Pos><HighPos>0</HighPos><Size>192</Size></X>
+		<Y><Align>WIDGET_ALIGN_LOW</Align><Pos>0</Pos><HighPos>0</HighPos><Size>22</Size></Y>
+	</Placement>
+	<Visible>false</Visible>
+	<Enabled>true</Enabled>
+	<TransparentInput>false</TransparentInput>
+	<PickChildrenOnly>false</PickChildrenOnly>
+	<IgnoreDblClick>true</IgnoreDblClick>
+	<Variants>
+		<Item>
+			<Reaction>acegui_drop_pick</Reaction>
+			<LayerHighlight href="AceGUIRowHi.(WidgetLayerSimpleTexture).xdb#xpointer(/WidgetLayerSimpleTexture)" />
+			<ReactionOnUp>true</ReactionOnUp>
+		</Item>
+	</Variants>
+	<useDefaultSounds>true</useDefaultSounds>
+</WidgetButton>

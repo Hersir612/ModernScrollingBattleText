@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- Textured button: the library's own nine-slice steel plates (Textures/AceSkinButton*,
+     drawn by scripts/gen-skin.py) for Normal/Highlighted/Pushed/Disabled. The
+     label is the AceGUICaption child (backend writes it). -->
+<WidgetButton>
+	<Name>AceGUIButton_Classic</Name>
+	<Priority>5</Priority>
+	<Children>
+		<Item href="AceGUICaption.(WidgetTextView).xdb" />
+	</Children>
+	<!-- transparent BackLayer kept for guaranteed pickability (SetBackgroundColor on an
+	     EmptyScalingLayer); the state textures render on top of it. -->
+	<BackLayer href="/Mods/SampleCommon/Elements/Corks/EmptyScalingLayer.(WidgetLayerSimpleTexture).xdb" />
+	<Placement>
+		<QuantumScale>false</QuantumScale>
+		<X><Align>WIDGET_ALIGN_LOW</Align><Pos>0</Pos><HighPos>0</HighPos><Size>120</Size></X>
+		<Y><Align>WIDGET_ALIGN_LOW</Align><Pos>0</Pos><HighPos>0</HighPos><Size>26</Size></Y>
+	</Placement>
+	<Visible>false</Visible>
+	<Enabled>true</Enabled>
+	<TransparentInput>false</TransparentInput>
+	<PickChildrenOnly>false</PickChildrenOnly>
+	<reactionOnPointing>acegui_tip</reactionOnPointing>
+	<IgnoreDblClick>true</IgnoreDblClick>
+	<Variants>
+		<Item>
+			<Reaction>acegui_button_click</Reaction>
+			<StateNormal><LayerMain href="Textures/AceSkinButtonN.(WidgetLayerTiledTexture).xdb" /></StateNormal>
+			<StateHighlighted><LayerMain href="Textures/AceSkinButtonH.(WidgetLayerTiledTexture).xdb" /></StateHighlighted>
+			<StatePushed><LayerMain href="Textures/AceSkinButtonP.(WidgetLayerTiledTexture).xdb" /></StatePushed>
+			<StateDisabled><LayerMain href="Textures/AceSkinButtonD.(WidgetLayerTiledTexture).xdb" /></StateDisabled>
+			<PushedOffset x="0" y="1" />
+			<ReactionOnUp>true</ReactionOnUp>
+		</Item>
+	</Variants>
+	<useDefaultSounds>true</useDefaultSounds>
+</WidgetButton>

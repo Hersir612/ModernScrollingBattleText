@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- The visible box of a MultiLineEditBox: an inset field plate under the multiline
+     editor, from below the label down to the confirm-button row. -->
+<WidgetPanel>
+	<Name>Field</Name>
+	<Priority>3</Priority>
+	<BackLayer href="Textures/AceSkinFieldN.(WidgetLayerTiledTexture).xdb" />
+	<Placement>
+		<QuantumScale>false</QuantumScale>
+		<X><Align>WIDGET_ALIGN_BOTH</Align><Pos>2</Pos><HighPos>2</HighPos><Size>0</Size></X>
+		<Y><Align>WIDGET_ALIGN_BOTH</Align><Pos>18</Pos><HighPos>28</HighPos><Size>0</Size></Y>
+	</Placement>
+	<Visible>true</Visible>
+	<Enabled>true</Enabled>
+	<TransparentInput>true</TransparentInput>
+	<PickChildrenOnly>false</PickChildrenOnly>
+</WidgetPanel>

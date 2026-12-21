@@ -1,0 +1,8 @@
+# Which lint profile a path is under (tools/allods-lua/lint.sh).
+
+# LibAce-Allods, vendored: its own repository lints it (docs/lua-exceptions.md#1).
+exclude src/ModernScrollingBattleText/Scripts/Libs/Ace/
+# LibDnD (SLA/oldodin), third-party with local fixes (docs/lua-exceptions.md#2).
+exclude src/ModernScrollingBattleText/Scripts/LibDnD.lua
+
+tests tests/

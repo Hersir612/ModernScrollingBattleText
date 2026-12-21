@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- Hover highlight for flat rows: dropdown options, tabs, tree entries and the
+     scrollbar arrows. A subtle brighten on pointing, used as the button's
+     LayerHighlight (textured buttons have a Highlighted state texture instead). -->
+<WidgetLayerSimpleTexture>
+	<Color>0x32FFFFFF</Color>
+	<BlendEffect>BLEND_EFFECT_ALPHABLND</BlendEffect>
+</WidgetLayerSimpleTexture>

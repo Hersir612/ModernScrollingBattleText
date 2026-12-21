@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--
+  ScrollAnchor — origin-зона "scroll area" (аналог UIParent CENTER в MSBT).
+  Клоны бегущего текста создаются как дети этого панели и позиционируются
+  через SetPlacementPlain в её координатах (posY=0 верх, растёт вниз).
+  clipContent=false — текст не обрезается за границами зоны.
+-->
+<WidgetPanel>
+	<Name>ScrollAnchor</Name>
+	<Priority>10</Priority>
+	<Children>
+		<Item href="ScrollTextProto.(WidgetTextView).xdb" />
+	</Children>
+	<BackLayer href="" />
+	<Placement>
+		<QuantumScale>false</QuantumScale>
+		<X>
+			<Align>WIDGET_ALIGN_BOTH</Align>
+			<Sizing>WIDGET_SIZING_DEFAULT</Sizing>
+			<Pos>0</Pos>
+			<HighPos>0</HighPos>
+			<Size>0</Size>
+		</X>
+		<Y>
+			<Align>WIDGET_ALIGN_BOTH</Align>
+			<Sizing>WIDGET_SIZING_DEFAULT</Sizing>
+			<Pos>0</Pos>
+			<HighPos>0</HighPos>
+			<Size>0</Size>
+		</Y>
+	</Placement>
+	<Visible>true</Visible>
+	<Enabled>true</Enabled>
+	<!-- Only children can receive input. Text and icons are transparent. -->
+	<TransparentInput>false</TransparentInput>
+	<PickChildrenOnly>true</PickChildrenOnly>
+	<clipContent>false</clipContent>
+</WidgetPanel>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- Standalone DiscreteSlider template — cloned directly into the Slider holder by
+     the backend (a slider, like an editline, does not survive a panel clone).
+     value<->pos is mapped in Lua: stepsCount = round((max-min)/step). -->
+<WidgetDiscreteSlider>
+	<Name>Bar_ElvUI</Name>
+	<Priority>5</Priority>
+	<Children />
+	<BackLayer href="Textures/AceSkinSliderTrack.(WidgetLayerTiledTexture).xdb" />
+	<Placement>
+		<QuantumScale>false</QuantumScale>
+		<!-- Full width, middle row (ElvUI layout): label above, value row below. The
+		     value editline lives on the bottom row, not over the bar, so the bar's drag
+		     path no longer collides with it (an editline under the thumb would grab the
+		     drag at the right end and the slider went dead — "stuck on the right"). -->
+		<X><Align>WIDGET_ALIGN_BOTH</Align><Pos>6</Pos><HighPos>6</HighPos><Size>0</Size></X>
+		<Y><Align>WIDGET_ALIGN_LOW</Align><Pos>19</Pos><HighPos>0</HighPos><Size>14</Size></Y>
+	</Placement>
+	<Visible>false</Visible>
+	<Enabled>true</Enabled>
+	<TransparentInput>false</TransparentInput>
+	<PickChildrenOnly>false</PickChildrenOnly>
+	<clipContent>false</clipContent>
+	<sliderButton href="AceGUISliderThumb.(WidgetButton).xdb" />
+	<moveArrangement>WIDGETS_ARRANGEMENT_L2R</moveArrangement>
+	<reactionChanged>acegui_slider_changed</reactionChanged>
+	<stepsCount>100</stepsCount>
+</WidgetDiscreteSlider>

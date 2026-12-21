@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- The visible box of a single-line EditBox: an inset field plate under the editline
+     (the holder itself stays transparent, so the label above is not boxed in).
+     TransparentInput: the editline on top takes the clicks. -->
+<WidgetPanel>
+	<Name>Field</Name>
+	<Priority>3</Priority>
+	<BackLayer href="Textures/AceSkinFieldN.(WidgetLayerTiledTexture).xdb" />
+	<Placement>
+		<QuantumScale>false</QuantumScale>
+		<X><Align>WIDGET_ALIGN_BOTH</Align><Pos>2</Pos><HighPos>2</HighPos><Size>0</Size></X>
+		<Y><Align>WIDGET_ALIGN_LOW</Align><Pos>18</Pos><HighPos>0</HighPos><Size>22</Size></Y>
+	</Placement>
+	<Visible>true</Visible>
+	<Enabled>true</Enabled>
+	<TransparentInput>true</TransparentInput>
+	<PickChildrenOnly>false</PickChildrenOnly>
+</WidgetPanel>

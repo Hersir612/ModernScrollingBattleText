@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- Dropdown = holder panel + label (top) + trigger button. The trigger clones
+     fine (Button); the popup + option rows are created dynamically by the backend
+     (cloned into the host so they float above the window). -->
+<WidgetPanel>
+	<Name>AceGUIDropdown_ElvUI</Name>
+	<Priority>4</Priority>
+	<Children>
+		<Item href="AceGUIEditLabel.(WidgetTextView).xdb" />
+		<Item href="AceGUIDropTrigger.(WidgetButton).xdb" />
+	</Children>
+	<BackLayer href="/Mods/SampleCommon/Elements/Corks/EmptyScalingLayer.(WidgetLayerSimpleTexture).xdb" />
+	<Placement>
+		<QuantumScale>false</QuantumScale>
+		<X><Align>WIDGET_ALIGN_LOW</Align><Pos>0</Pos><HighPos>0</HighPos><Size>200</Size></X>
+		<Y><Align>WIDGET_ALIGN_LOW</Align><Pos>0</Pos><HighPos>0</HighPos><Size>42</Size></Y>
+	</Placement>
+	<Visible>false</Visible>
+	<Enabled>true</Enabled>
+	<TransparentInput>false</TransparentInput>
+	<PickChildrenOnly>false</PickChildrenOnly>
+	<reactionOnPointing>acegui_tip</reactionOnPointing>
+</WidgetPanel>

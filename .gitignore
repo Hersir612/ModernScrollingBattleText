@@ -1,0 +1,11 @@
+# build artifacts
+ModernScrollingBattleText-*.zip
+*.tmp
+err.tmp
+
+# editor / OS
+*.swp
+.DS_Store
+
+/dist/
+/build/

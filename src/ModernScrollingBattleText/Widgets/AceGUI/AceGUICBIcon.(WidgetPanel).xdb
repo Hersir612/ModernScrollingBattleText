@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- Optional icon slot for a CheckBox (BigWigs ability row: check + icon + name).
+     Hidden by default; Backend:SetImage shows it + tints via SetBackgroundTexture
+     and shifts the Label right. 16x16, just after the 16px MarkBox (x=3..19). -->
+<WidgetPanel>
+	<Name>Icon</Name>
+	<Priority>4</Priority>
+	<BackLayer href="/Mods/SampleCommon/Elements/Corks/EmptyScalingLayer.(WidgetLayerSimpleTexture).xdb" />
+	<Placement>
+		<QuantumScale>false</QuantumScale>
+		<X><Align>WIDGET_ALIGN_LOW</Align><Pos>20</Pos><HighPos>0</HighPos><Size>16</Size></X>
+		<Y><Align>WIDGET_ALIGN_CENTER</Align><Pos>0</Pos><HighPos>0</HighPos><Size>16</Size></Y>
+	</Placement>
+	<Visible>false</Visible>
+	<Enabled>true</Enabled>
+	<TransparentInput>true</TransparentInput>
+	<PickChildrenOnly>true</PickChildrenOnly>
+	<clipContent>true</clipContent>
+</WidgetPanel>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- The dropdown list. Cloned into the host so it floats above the window; placed
+     with WIDGET_ALIGN_LOW_ABS and positioned by the backend at the trigger's
+     GetRealRect (absolute screen coords). -->
+<WidgetPanel>
+	<Name>AceGUIDropPopup_ElvUI</Name>
+	<Priority>9700</Priority>
+	<BackLayer href="Textures/AceSkinWindow.(WidgetLayerTiledTexture).xdb" />
+	<Placement>
+		<QuantumScale>false</QuantumScale>
+		<X><Align>WIDGET_ALIGN_LOW_ABS</Align><Pos>0</Pos><HighPos>0</HighPos><Size>200</Size></X>
+		<Y><Align>WIDGET_ALIGN_LOW_ABS</Align><Pos>0</Pos><HighPos>0</HighPos><Size>120</Size></Y>
+	</Placement>
+	<Visible>false</Visible>
+	<Enabled>true</Enabled>
+	<TransparentInput>false</TransparentInput>
+	<PickChildrenOnly>false</PickChildrenOnly>
+	<clipContent>false</clipContent>
+</WidgetPanel>
