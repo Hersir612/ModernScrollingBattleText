@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "name": "ModernScrollingBattleText",
+  "addonDir": "src/ModernScrollingBattleText",
+  "exclude": [
+    "Widgets/Scroll/HandleLabel.(WidgetTextView).xdb"
+  ],
+  "versionStamp": {
+    "manifest": true,
+    "lua": [
+      {
+        "file": "Scripts/Globals.lua",
+        "assignment": "local VERSION"
+      }
+    ]
+  }
+}

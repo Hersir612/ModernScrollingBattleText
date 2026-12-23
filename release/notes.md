@@ -1,10 +1,9 @@
-- Обновили AceEvent и AceSerializer для клиента 18.0. Персональные фильтры применяются только к поддерживаемым событиям.
-- При разборе повреждённых профилей библиотека возвращает описание ошибки без `pcall`. Формат профилей сохранён.
+- Настроили установку из ветки через Allods Addon Manager (AAM). Аддон показывает версию с номером коммита. Из установки исключён устаревший виджет перемещения, как и в релизных архивах.
 
 ### SHA-256
 
 ```text
-0e60c97cfe0d1afae59107f7c2338174d006c97e39745dabe4d516a9b50507ec  ModernScrollingBattleText-0.7.1.zip
-251bfa6014ccdb5108ae17da6d70dc74fea14386197d1942076fbed85143de13  ModernScrollingBattleText-0.7.1-utf8.zip
-dfe409ed95d09fbdfae84e9ad243ad9d34d68dbad79db7f689a193996fb32645  ModernScrollingBattleText.pak
+e5b31f72b010f00e5fb4cfdd26c6e27b8e1fbaf55d5b3510309ec69a33e341c9  ModernScrollingBattleText-0.7.2.zip
+c90582e2d68e657d8493defcafdb313866d9abfb4de2b3e252d90ae56c0d4b31  ModernScrollingBattleText-0.7.2-utf8.zip
+841e13cde4b59487a00cdb4c2fe3a4f4b581d9c979fded966a7b0a2d90df803b  ModernScrollingBattleText.pak
 ```

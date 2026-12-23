@@ -2,10 +2,10 @@
 <UIAddon>
 	<Name>ModernScrollingBattleText</Name>
 	<Author>Hersir</Author>
-	<Version>0.7.1</Version>
+	<Version>0.7.2</Version>
 	<userAddonInfo>
 		<author>Hersir</author>
-		<version>0.7.1</version>
+		<version>0.7.2</version>
 	</userAddonInfo>
 	<Desc>Scrolling combat text for Allods Online (port of Mik's Scrolling Battle Text).</Desc>
 	<AutoStart>true</AutoStart>
